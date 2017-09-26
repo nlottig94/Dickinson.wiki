@@ -1,13 +1,5 @@
 These are the **Variant Tags** that we will be using on the image file names as well as when we are coding the variants:
 
-* `lRESD` = letter to Reverend Edward S. Dwight
-* `lSD` = letter to Susan Dickinson
-* `lMW` = letter to Maria Whitney
-* `lCST` = letter to Catherine Scott Turner
-* `lMB` = letter to Mary Bowles
-* `lSB` = letter Samuel Bowles
-* `lTWH` = letter to Thomas Wentworth Higgins
-
 * 1890 Poems, edited by Mabel Loomis Todd and Thomas Wentworth Higginson
     * Tag: `#poems1`
     * Poem(s): 1604, 1610
@@ -29,29 +21,53 @@ These are the **Variant Tags** that we will be using on the image file names as 
     * Color: `#00CC00`
 
 * Centenary Edition
+    * Tag: `#ce`
+    * Poem(s): 1601, 1602, 1603, 1604, 1605, 1607, 1609, 1610, 1611
+    * Color: `#0099CC`
 
-Tag: #ce
-Poem(s): 1601, 1602, 1603, 1604, 1605, 1607, 1609, 1610, 1611
-Color: #0099CC
-Final Harvest
+* Final Harvest
+    * Tag: `#fh`
+    * Poem(s): 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1609, 1610
+    * Color: `#2200CC`
 
-Tag: #fh
-Poem(s): 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1609, 1610
-Color: #2200CC
-Bolts of Melody
+* Bolts of Melody
+    * Tag: `#bm`
+    * Poem(s): 1608
+    * Color: `#8800CC`
 
-Tag: #bm
-Poem(s): 1608
-Color: #8800CC
-Atlantic Monthly
+* Atlantic Monthly
+    * Tag: `#am`
+    * Poem(s): 1602
+    * Color: `#ff4dff`
 
-Tag: #am
-Poem(s): 1602
-Color: #ff4dff
-Letter to Susan Dickinson
+* Letter to Susan Dickinson
+    * Tag: `#lSD`
+    * Poem(s): 1611
+    * Color: `#ec008c`
 
-Tag: #lSD
-Poem(s): 1611
-Color: #ec008c
+* Letter to Reverend Edward S. Dwight
+    * Tag: `lRESD`
+    * Poem(s): 
+    * Color: 
+* Letter to Maria Whitney
+    * Tag: `lMW`
+    * Poem(s): 
+    * Color: 
+* Letter to Catherine Scott Turner
+    * Tag: `lCST`
+    * Poem(s): 
+    * Color: 
+* Letter to Mary Bowles
+    * Tag: `lMB`
+    * Poem(s): 
+    * Color: 
+* Letter Samuel Bowles
+    * Tag: `lSB`
+    * Poem(s): 
+    * Color: 
+* Letter to Thomas Wentworth Higgins
+    * Tag: `lTWH`
+    * Poem(s): 
+    * Color: 
 
 More to come!
