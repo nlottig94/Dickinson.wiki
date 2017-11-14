@@ -70,4 +70,9 @@ These are the **Variant Tags** that we will be using on the image file names as 
     * Poem(s): 
     * Color: 
 
+* Letter to (William) Austin Dickinson
+    * Tag: `lAD`
+    * Poem(s): 
+    * Color: 
+
 More to come!
