@@ -75,4 +75,9 @@ These are the **Variant Tags** that we will be using on the image file names as 
     * Poem(s): 
     * Color: 
 
+* Letter to Unknown Recipient
+    * Tag: `lUnknown`
+    * Poem(s): 
+    * Color: 
+
 More to come!
