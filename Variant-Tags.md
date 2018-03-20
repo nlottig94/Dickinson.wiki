@@ -2,7 +2,8 @@ These are the **Variant Tags** that we will be using on the image file names as 
 
 * Original Dickinson
     * Tag: `#df16`, `#df6`
-    * Color: `#C80000`
+    * Color: `#e51d1d`
+    * Button Depressed: `#e61a1a`
 
 * 1890 Poems, edited by Mabel Loomis Todd and Thomas Wentworth Higginson
     * Tag: `#poems1`
