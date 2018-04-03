@@ -85,4 +85,8 @@ These are the **Variant Tags** that we will be using on the image file names as 
     * Poem(s): 
     * Color: 
 
+* _Emily Dickinson's Poems: As She Preserved Them_
+    * Tag: `EDP`
+
+
 More to come!
